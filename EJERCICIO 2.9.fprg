@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 2.9"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 10:36:06 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjI3OjM1IHAu4oCvbS47MTExODU="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjM2OjA2IHAu4oCvbS47MTsxMTI5MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Numero, Divisor, Suma" type="Integer" array="False" size=""/>
+            <assign variable="Numero" expression="1"/>
+            <while expression="Numero &lt;= 500">
+                <assign variable="Suma" expression="0"/>
+                <assign variable="Divisor" expression="1"/>
+                <while expression="Divisor &lt; Numero">
+                    <if expression="Numero Mod Divisor = 0">
+                        <then>
+                            <assign variable="Suma" expression="Suma+Divisor"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <assign variable="Divisor" expression="Divisor+1"/>
+                </while>
+                <if expression="Suma = Numero">
+                    <then>
+                        <output expression="Numero" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="Numero" expression="Numero+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

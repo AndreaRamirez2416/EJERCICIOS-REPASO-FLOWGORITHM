@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 1.6"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 07:39:18 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA3OjAxOjQyIHAu4oCvbS47MTExNzk="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA3OjM5OjE4IHAu4oCvbS47MTsxMTMwMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Nota1, Nota2, Nota3, Nota4, Nota5, Promedio, Mayor, Menor" type="Real" array="False" size=""/>
+            <output expression="&quot;Ingrese Nota1 (0-100): &quot;" newline="True"/>
+            <input variable="Nota1"/>
+            <output expression="&quot;Ingrese Nota2 (0-100): &quot;" newline="True"/>
+            <input variable="Nota2"/>
+            <output expression="&quot;Ingrese Nota3 (0-100): &quot;" newline="True"/>
+            <input variable="Nota3"/>
+            <output expression="&quot;Ingrese Nota4 (0-100): &quot;" newline="True"/>
+            <input variable="Nota4"/>
+            <output expression="&quot;Ingrese Nota5 (0-100): &quot;" newline="True"/>
+            <input variable="Nota5"/>
+            <if expression="(Nota1&lt;0||Nota1&gt;100)||(Nota2&lt;0||Nota2&gt;100)||(Nota3&lt;0||Nota3&gt;100)||(Nota4&lt;0||Nota4&gt;100)||(Nota5&lt;0||Nota5&gt;100)">
+                <then>
+                    <output expression="&quot;Error: Todas las calificaciones deben estar entre 0 y 100.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="Promedio" expression="(Nota1+Nota2+Nota3+Nota4+Nota5)/5"/>
+                    <assign variable="Mayor" expression="Nota1"/>
+                    <assign variable="Menor" expression="Nota1"/>
+                    <if expression="Nota2&gt;Mayor">
+                        <then>
+                            <assign variable="Mayor" expression="Nota2"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota2&lt;Menor">
+                        <then>
+                            <assign variable="Menor" expression="Nota2"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota3&gt;Mayor">
+                        <then>
+                            <assign variable="Mayor" expression="Nota3"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota3&lt;Menor">
+                        <then>
+                            <assign variable="Menor" expression="Nota3"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota4&gt;Mayor">
+                        <then>
+                            <assign variable="Mayor" expression="Nota4"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota4&lt;Menor">
+                        <then>
+                            <assign variable="Menor" expression="Nota4"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota5&gt;Mayor">
+                        <then>
+                            <assign variable="Mayor" expression="Nota5"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="Nota5&lt;Menor">
+                        <then>
+                            <assign variable="Menor" expression="Nota5"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <output expression="&quot;Promedio: &quot; &amp; Promedio" newline="True"/>
+                    <if expression="Promedio&gt;=60">
+                        <then>
+                            <output expression="&quot;Resultado: APROBO&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Resultado: REPROBO&quot;" newline="True"/>
+                        </else>
+                    </if>
+                    <output expression="&quot;Nota mas alta: &quot; &amp; Mayor" newline="True"/>
+                    <output expression="&quot;Nota mas baja: &quot; &amp; Menor" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

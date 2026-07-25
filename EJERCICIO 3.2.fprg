@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 3.2"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 11:37:48 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzExOjIzOjU1IHAu4oCvbS47MTExODQ="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzExOjM3OjQ4IHAu4oCvbS47MTsxMTI5OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Numeros" type="Integer" array="True" size="10"/>
+            <declare name="i, Suma, Maximo, Minimo, Promedio, Mayores" type="Integer" array="False" size=""/>
+            <assign variable="Suma" expression="0"/>
+            <for variable="i" start="0" end="9" direction="inc" step="1">
+                <output expression="&quot;Ingrese el n&#250;mero &quot; &amp; i + 1 &amp; &quot;:&quot;" newline="True"/>
+                <input variable="Numeros[i]"/>
+                <assign variable="Suma" expression="Suma+Numeros[i]"/>
+                <if expression="i=0">
+                    <then>
+                        <assign variable="Maximo" expression="Numeros[i]"/>
+                        <assign variable="Minimo" expression="Numeros[i]"/>
+                    </then>
+                    <else>
+                        <if expression="Numeros[i]&gt;Maximo">
+                            <then>
+                                <assign variable="Maximo" expression="Numeros[i]"/>
+                            </then>
+                            <else/>
+                        </if>
+                    </else>
+                </if>
+                <if expression="Numeros[i]&lt;Minimo">
+                    <then>
+                        <assign variable="Minimo" expression="Numeros[i]"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <assign variable="Promedio" expression="Suma/10"/>
+            <assign variable="Mayores" expression="0"/>
+            <for variable="i" start="0" end="9" direction="inc" step="1">
+                <if expression="Numeros[i]&gt;Promedio">
+                    <then>
+                        <assign variable="Mayores" expression="Mayores+1"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;M&#225;ximo: &quot; &amp; Maximo" newline="True"/>
+            <output expression="&quot;M&#237;nimo: &quot; &amp; Minimo" newline="True"/>
+            <output expression="&quot;Promedio: &quot; &amp; Promedio" newline="True"/>
+            <output expression="&quot;Cantidad sobre el promedio: &quot; &amp; Mayores" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

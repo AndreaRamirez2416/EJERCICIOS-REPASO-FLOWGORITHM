@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 1.2"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 04:55:39 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA0OjQxOjIxIHAu4oCvbS47MTExNzc="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA0OjU1OjM5IHAu4oCvbS47MTsxMTI5OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Horas, HorasEx, SalarioBruto, Descuento, SalarioNeto" type="Real" array="False" size=""/>
+            <output expression="&quot;Ingrese horas trabajadas: &quot;" newline="True"/>
+            <input variable="Horas"/>
+            <if expression="Horas&lt;=40">
+                <then>
+                    <assign variable="SalarioBruto" expression="Horas*15000"/>
+                </then>
+                <else>
+                    <assign variable="HorasEx" expression="Horas-40"/>
+                    <assign variable="SalarioBruto" expression="(40*15000)+(HorasEx*15000*1.5)"/>
+                </else>
+            </if>
+            <if expression="SalarioBruto&gt;1500000">
+                <then>
+                    <assign variable="Descuento" expression="SalarioBruto*0.04"/>
+                </then>
+                <else>
+                    <assign variable="Descuento" expression="0"/>
+                </else>
+            </if>
+            <assign variable="SalarioNeto" expression="SalarioBruto-Descuento"/>
+            <output expression="&quot;SalarioBruto: $&quot; &amp; SalarioBruto" newline="True"/>
+            <output expression="&quot;Descuento de salud: $&quot; &amp; Descuento" newline="True"/>
+            <output expression="&quot;Salario neto: $&quot; &amp; SalarioNeto" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

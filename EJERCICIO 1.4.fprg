@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 1.4"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 06:21:13 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA1OjQ4OjEzIHAu4oCvbS47MTExODY="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA2OjIxOjEzIHAu4oCvbS47MTsxMTI4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Opcion" type="Integer" array="False" size=""/>
+            <declare name="Radio, Base, Altura, Largo, Ancho, Lado, Area, Perimetro" type="Real" array="False" size=""/>
+            <declare name="Continuar" type="Boolean" array="False" size=""/>
+            <assign variable="Continuar" expression="True"/>
+            <while expression="Continuar">
+                <output expression="&quot;===== MENU FIGURAS GEOMETRICAS =====&quot;" newline="True"/>
+                <output expression="&quot;1. Area Circulo&quot;" newline="True"/>
+                <output expression="&quot;2. Area Rectangulo&quot;" newline="True"/>
+                <output expression="&quot;3. Area Triangulo&quot;" newline="True"/>
+                <output expression="&quot;4. Perimetro de un Cuadrado&quot;" newline="True"/>
+                <output expression="&quot;5. Salir&quot;" newline="True"/>
+                <output expression="&quot;Ingrese la Opcion&quot;" newline="True"/>
+                <input variable="Opcion"/>
+                <if expression="Opcion==5">
+                    <then>
+                        <assign variable="Continuar" expression="False"/>
+                        <output expression="&quot;Programa Finalizado&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="Opcion==1">
+                            <then>
+                                <output expression="&quot;Ingrese el radio: &quot;" newline="True"/>
+                                <input variable="Radio"/>
+                                <assign variable="Area" expression="3.1416*Radio*Radio"/>
+                                <output expression="&quot;El area del circulo es: &quot; &amp; Area" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="Opcion==2">
+                                    <then>
+                                        <output expression="&quot;Ingrese el Largo: &quot;" newline="True"/>
+                                        <input variable="Largo"/>
+                                        <output expression="&quot;Ingrese el Ancho: &quot;" newline="True"/>
+                                        <input variable="Ancho"/>
+                                        <assign variable="Area" expression="Largo*Ancho"/>
+                                        <output expression="&quot;El area del Rectangulo es: &quot; &amp; Area" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="Opcion==3">
+                                            <then>
+                                                <output expression="&quot;Ingrese la Base: &quot;" newline="True"/>
+                                                <input variable="Base"/>
+                                                <output expression="&quot;Ingrese la Altura: &quot;" newline="True"/>
+                                                <input variable="Altura"/>
+                                                <assign variable="Area" expression="(Base*Altura)/2"/>
+                                                <output expression="&quot;El area del Triangulo es: &quot; &amp; Area" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="Opcion==4">
+                                                    <then>
+                                                        <output expression="&quot;Ingrese lado del Cuadrado: &quot;" newline="True"/>
+                                                        <input variable="Lado"/>
+                                                        <assign variable="Perimetro" expression="Lado*4"/>
+                                                        <output expression="&quot;El perimetro del Cuadrado es: &quot; &amp; Perimetro" newline="True"/>
+                                                    </then>
+                                                    <else/>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

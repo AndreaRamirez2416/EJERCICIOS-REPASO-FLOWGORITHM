@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 1.1"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 04:32:49 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA0OjE4OjUzIHAu4oCvbS47MTExODY="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTIyOzA0OjMyOjQ5IHAu4oCvbS47MTsxMTI5NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Km, Cm, M, Millas" type="Real" array="False" size=""/>
+            <output expression="&quot;Ingrese distancia en Km: &quot;" newline="True"/>
+            <input variable="Km"/>
+            <assign variable="M" expression="Km*1000"/>
+            <assign variable="Cm" expression="Km*10000"/>
+            <assign variable="Millas" expression="KM*0.621371"/>
+            <output expression="&quot;Resultado de la convercion: &quot;" newline="True"/>
+            <output expression="&quot;Km: &quot; &amp; Km" newline="True"/>
+            <output expression="&quot;Cm: &quot; &amp; Cm" newline="True"/>
+            <output expression="&quot;M: &quot; &amp; M" newline="True"/>
+            <output expression="&quot;Millas: &quot; &amp; Millas" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

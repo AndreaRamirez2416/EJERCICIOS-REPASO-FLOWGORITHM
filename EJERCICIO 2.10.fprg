@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 2.10"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 10:48:43 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjM2OjQ5IHAu4oCvbS47MTExOTA="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjQ4OjQzIHAu4oCvbS47MTsxMTI5NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Numero, Residuo" type="Integer" array="False" size=""/>
+            <declare name="Binario" type="String" array="False" size=""/>
+            <output expression="&quot;Ingrese un n&#250;mero decimal positivo: &quot;" newline="True"/>
+            <input variable="Numero"/>
+            <assign variable="Binario" expression="&quot;&quot;"/>
+            <while expression="Numero&gt;0">
+                <assign variable="Residuo" expression="Numero Mod 2"/>
+                <assign variable="Binario" expression="Residuo&amp;Binario"/>
+                <assign variable="Numero" expression="Numero/2"/>
+            </while>
+            <output expression="&quot;El n&#250;mero en binario es: &quot; &amp; Binario" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

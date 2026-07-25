@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 3.1"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 11:23:26 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzExOjAxOjMwIHAu4oCvbS47MTExNzM="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzExOjIzOjI2IHAu4oCvbS47MTsxMTI5MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Numero, Base, Exponente" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ingrese un n&#250;mero: &quot;" newline="True"/>
+            <input variable="Numero"/>
+            <output expression="&quot;FuncionFactorial: &quot; &amp; FuncionFactorial(numero)" newline="True"/>
+            <if expression="EsPrimo(numero)">
+                <then>
+                    <output expression="&quot;El n&#250;mero es primo.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;El n&#250;mero no es primo.&quot;" newline="True"/>
+                </else>
+            </if>
+            <if expression="EsPar(numero)">
+                <then>
+                    <output expression="&quot;El n&#250;mero es par.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;El n&#250;mero es impar.&quot;" newline="True"/>
+                </else>
+            </if>
+            <output expression="&quot;Ingrese la base: &quot;" newline="True"/>
+            <input variable="Base"/>
+            <output expression="&quot;Ingrese el exponente: &quot;" newline="True"/>
+            <input variable="Exponente"/>
+            <output expression="&quot;Potencia: &quot; &amp; Potencia(Base, Exponente)" newline="True"/>
+        </body>
+    </function>
+    <function name="EsPar" type="Boolean" variable="EsPar">
+        <parameters>
+            <parameter name="N" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="EsPar" type="Boolean" array="False" size=""/>
+            <if expression="N Mod 2 = 0">
+                <then>
+                    <assign variable="EsPar" expression="True"/>
+                </then>
+                <else>
+                    <assign variable="EsPar" expression="False"/>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="EsPrimo" type="Boolean" variable="EsPrimo">
+        <parameters>
+            <parameter name="N" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="EsPrimo" type="Boolean" array="False" size=""/>
+            <assign variable="EsPrimo" expression="True"/>
+            <if expression="N&lt;=1">
+                <then>
+                    <assign variable="EsPrimo" expression="False"/>
+                </then>
+                <else>
+                    <assign variable="i" expression="2"/>
+                </else>
+            </if>
+            <while expression="i&lt;N">
+                <if expression="N Mod i = 0">
+                    <then>
+                        <assign variable="EsPrimo" expression="False"/>
+                    </then>
+                    <else/>
+                </if>
+                <assign variable="i" expression="i+1"/>
+            </while>
+        </body>
+    </function>
+    <function name="FuncionFactorial" type="Integer" variable="Resultado">
+        <parameters>
+            <parameter name="N" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, Resultado" type="Integer" array="False" size=""/>
+            <assign variable="Resultado" expression="1"/>
+            <assign variable="i" expression="1"/>
+            <while expression="i&lt;=N">
+                <assign variable="Resultado" expression="Resultado*i"/>
+                <assign variable="i" expression="i+1"/>
+            </while>
+        </body>
+    </function>
+    <function name="Potencia" type="Integer" variable="Resultado">
+        <parameters>
+            <parameter name="Base" type="Integer" array="False"/>
+            <parameter name="Exponente" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, Resultado" type="Integer" array="False" size=""/>
+            <assign variable="Resultado" expression="1"/>
+            <assign variable="i" expression="1"/>
+            <while expression="i&lt;=Exponente">
+                <assign variable="Resultado" expression="Resultado*Base"/>
+                <assign variable="i" expression="i+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

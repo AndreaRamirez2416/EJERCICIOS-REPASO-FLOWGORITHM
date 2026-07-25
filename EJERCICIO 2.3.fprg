@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 2.3"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 10:06:03 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjAwOjQzIHAu4oCvbS47MTExNzU="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjA2OjAzIHAu4oCvbS47MTsxMTI4NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Intentos" type="Integer" array="False" size=""/>
+            <declare name="Contrase&#241;a" type="String" array="False" size=""/>
+            <assign variable="Intentos" expression="0"/>
+            <assign variable="Contrase&#241;a" expression="&quot;&quot;"/>
+            <while expression="Contrase&#241;a &lt;&gt; &quot;admin123&quot;">
+                <output expression="&quot;Ingrese la contrase&#241;a:&quot;" newline="True"/>
+                <input variable="Contrase&#241;a"/>
+                <assign variable="Intentos" expression="Intentos+1"/>
+                <if expression="Contrase&#241;a &lt;&gt; &quot;admin123&quot;">
+                    <then>
+                        <output expression="&quot;Contrase&#241;a incorrecta.&quot;" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+            </while>
+            <output expression="&quot;&#161;Contrase&#241;a correcta!&quot;" newline="True"/>
+            <output expression="&quot;N&#250;mero de intentos: &quot; &amp; intentos" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 2.5"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 10:16:25 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjEyOjE4IHAu4oCvbS47MTExODA="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjE2OjI1IHAu4oCvbS47MTsxMTI5MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N, Contador, A, B, Siguiente" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#191;Cu&#225;ntos t&#233;rminos desea generar?&quot;" newline="True"/>
+            <input variable="N"/>
+            <assign variable="A" expression="0"/>
+            <assign variable="B" expression="1"/>
+            <assign variable="Contador" expression="1"/>
+            <while expression="Contador &lt;= N">
+                <output expression="A" newline="True"/>
+                <assign variable="Siguiente" expression="A+B"/>
+                <assign variable="A" expression="B"/>
+                <assign variable="B" expression="Siguiente"/>
+                <assign variable="Contador" expression="Contador+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

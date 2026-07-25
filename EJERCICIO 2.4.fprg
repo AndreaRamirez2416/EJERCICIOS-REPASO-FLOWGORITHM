@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 2.4"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 10:12:14 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjA2OjM2IHAu4oCvbS47MTExODM="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjEyOjE0IHAu4oCvbS47MTsxMTI4NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Numero, i" type="Integer" array="False" size=""/>
+            <declare name="esPrimo" type="Boolean" array="False" size=""/>
+            <output expression="&quot;Ingrese un n&#250;mero entero positivo: &quot;" newline="True"/>
+            <input variable="Numero"/>
+            <if expression="Numero &lt;= 1">
+                <then>
+                    <output expression="&quot;El n&#250;mero no es primo.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="esPrimo" expression="true"/>
+                    <assign variable="i" expression="2"/>
+                    <while expression="i &lt; Numero">
+                        <if expression="Numero Mod i = 0">
+                            <then>
+                                <assign variable="esPrimo" expression="false"/>
+                            </then>
+                            <else/>
+                        </if>
+                        <assign variable="i" expression="i+1"/>
+                    </while>
+                    <if expression="esPrimo">
+                        <then>
+                            <output expression="&quot;El n&#250;mero es primo.&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;El n&#250;mero no es primo.&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

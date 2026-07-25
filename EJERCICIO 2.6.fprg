@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="EJERCICIO 2.6"/>
+        <attribute name="authors" value="andre"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-24 10:23:06 p.&#8239;m."/>
+        <attribute name="created" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjE2OjU0IHAu4oCvbS47MTExODQ="/>
+        <attribute name="edited" value="YW5kcmU7SFBDQVJPUkFNSVJFWjsyMDI2LTA3LTI0OzEwOjIzOjA2IHAu4oCvbS47MTsxMTI4Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Secreto, Numero, Intentos" type="Integer" array="False" size=""/>
+            <assign variable="Secreto" expression="Random(100)"/>
+            <assign variable="Intentos" expression="0"/>
+            <assign variable="Numero" expression="0"/>
+            <while expression="Numero &lt;&gt; Secreto">
+                <output expression="&quot;Adivine el n&#250;mero (1 al 100): &quot;" newline="True"/>
+                <input variable="Numero"/>
+                <assign variable="Intentos" expression="Intentos+1"/>
+                <if expression="Numero &gt; Secreto">
+                    <then>
+                        <output expression="&quot;Muy alto&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="Numero &lt; Secreto">
+                            <then>
+                                <output expression="&quot;Muy bajo&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;&#161;Correcto!&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+            <output expression="&quot;Adivin&#243; el n&#250;mero en &quot; &amp; Intentos &amp; &quot; intentos.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
